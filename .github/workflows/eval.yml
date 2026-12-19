@@ -7,6 +7,7 @@ jobs:
     timeout-minutes: 340
     strategy:
       fail-fast: false
+      max-parallel: 5
       matrix:
         shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
     steps:
@@ -24,10 +25,15 @@ jobs:
         env:
           SHARD: ${{ matrix.shard }}
         run: |
+          echo "shard $SHARD start $(date -u +%FT%TZ)"
           python split_records.py "$SHARD" 20 > shard_records.json
           ./fetch_shard.sh
+          echo "fetched $(date -u +%FT%TZ)"
           (python benchmark_up/benchmark/evaluate.py --records shard_records.json --data_root eval-data --pred_dir flat --ocr_results out/ocr.json --output shard_out.json --device cpu > shard_log.txt 2>&1; echo "exit=$?" >> shard_log.txt) || true
           tail -5 shard_log.txt
+      - name: Show shard log even on failure
+        if: always()
+        run: cat shard_log.txt 2>/dev/null | tail -40 || echo "no shard_log.txt"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
