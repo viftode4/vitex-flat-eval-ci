@@ -24,6 +24,8 @@ jobs:
       - name: Run shard
         env:
           SHARD: ${{ matrix.shard }}
+          # LPIPS loads trusted .pth weights via torch.load; torch>=2.6 defaults to weights_only=True and fails on them
+          TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD: "1"
         run: |
           echo "shard $SHARD start $(date -u +%FT%TZ)"
           python split_records.py "$SHARD" 20 > shard_records.json
