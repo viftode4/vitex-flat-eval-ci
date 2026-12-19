@@ -1,0 +1,1258 @@
+[
+  {
+    "id": "0000013_00000",
+    "original_video": "original_videos/0000013_00000.mp4",
+    "mask_video": "masks/0000013_00000.mp4",
+    "source_text": "GAUGES",
+    "target_text": "SCALES",
+    "instruction": "Change GAUGES to SCALES; preserve everything else."
+  },
+  {
+    "id": "0000050_00000",
+    "original_video": "original_videos/0000050_00000.mp4",
+    "mask_video": "masks/0000050_00000.mp4",
+    "source_text": "FRUIT",
+    "target_text": "APPLE",
+    "instruction": "Change FRUIT to APPLE; preserve everything else."
+  },
+  {
+    "id": "0000149_00000",
+    "original_video": "original_videos/0000149_00000.mp4",
+    "mask_video": "masks/0000149_00000.mp4",
+    "source_text": "35,000",
+    "target_text": "40,000",
+    "instruction": "Change 35,000 to 40,000; preserve everything else."
+  },
+  {
+    "id": "0000152_00000",
+    "original_video": "original_videos/0000152_00000.mp4",
+    "mask_video": "masks/0000152_00000.mp4",
+    "source_text": "3i(5+30i)",
+    "target_text": "2i(4+20i)",
+    "instruction": "Change 3i(5+30i) to 2i(4+20i); preserve everything else."
+  },
+  {
+    "id": "0000229_00000",
+    "original_video": "original_videos/0000229_00000.mp4",
+    "mask_video": "masks/0000229_00000.mp4",
+    "source_text": "SOC",
+    "target_text": "COC",
+    "instruction": "Change SOC to COC; preserve everything else."
+  },
+  {
+    "id": "0000241_00000",
+    "original_video": "original_videos/0000241_00000.mp4",
+    "mask_video": "masks/0000241_00000.mp4",
+    "source_text": "Window",
+    "target_text": "Door",
+    "instruction": "Change Window to Door; preserve everything else."
+  },
+  {
+    "id": "0000253_00000",
+    "original_video": "original_videos/0000253_00000.mp4",
+    "mask_video": "masks/0000253_00000.mp4",
+    "source_text": "Presentations",
+    "target_text": "Conversations",
+    "instruction": "Change Presentations to Conversations; preserve everything else."
+  },
+  {
+    "id": "0000280_00000",
+    "original_video": "original_videos/0000280_00000.mp4",
+    "mask_video": "masks/0000280_00000.mp4",
+    "source_text": "NATIONALE",
+    "target_text": "RATIONALE",
+    "instruction": "Change NATIONALE to RATIONALE; preserve everything else."
+  },
+  {
+    "id": "0000364_00000",
+    "original_video": "original_videos/0000364_00000.mp4",
+    "mask_video": "masks/0000364_00000.mp4",
+    "source_text": "ICE",
+    "target_text": "LIT",
+    "instruction": "Change ICE to LIT; preserve everything else."
+  },
+  {
+    "id": "0000436_00000",
+    "original_video": "original_videos/0000436_00000.mp4",
+    "mask_video": "masks/0000436_00000.mp4",
+    "source_text": "Warranty Info",
+    "target_text": "Terms & Conditions",
+    "instruction": "Change Warranty Info to Terms & Conditions; preserve everything else."
+  },
+  {
+    "id": "0000484_00000",
+    "original_video": "original_videos/0000484_00000.mp4",
+    "mask_video": "masks/0000484_00000.mp4",
+    "source_text": "CNBC",
+    "target_text": "CNN",
+    "instruction": "Change CNBC to CNN; preserve everything else."
+  },
+  {
+    "id": "0000485_00000",
+    "original_video": "original_videos/0000485_00000.mp4",
+    "mask_video": "masks/0000485_00000.mp4",
+    "source_text": "Color",
+    "target_text": "Shape",
+    "instruction": "Change Color to Shape; preserve everything else."
+  },
+  {
+    "id": "0000513_00000",
+    "original_video": "original_videos/0000513_00000.mp4",
+    "mask_video": "masks/0000513_00000.mp4",
+    "source_text": "MIKE'S",
+    "target_text": "JANE'S",
+    "instruction": "Change MIKE'S to JANE'S; preserve everything else."
+  },
+  {
+    "id": "0000557_00000",
+    "original_video": "original_videos/0000557_00000.mp4",
+    "mask_video": "masks/0000557_00000.mp4",
+    "source_text": "Range",
+    "target_text": "Fund",
+    "instruction": "Change Range to Fund; preserve everything else."
+  },
+  {
+    "id": "0000569_00000",
+    "original_video": "original_videos/0000569_00000.mp4",
+    "mask_video": "masks/0000569_00000.mp4",
+    "source_text": "Jescar",
+    "target_text": "Curry",
+    "instruction": "Change Jescar to Curry; preserve everything else."
+  },
+  {
+    "id": "0000592_00000",
+    "original_video": "original_videos/0000592_00000.mp4",
+    "mask_video": "masks/0000592_00000.mp4",
+    "source_text": "Test Prep",
+    "target_text": "Math Work",
+    "instruction": "Change Test Prep to Math Work; preserve everything else."
+  },
+  {
+    "id": "0000599_00000",
+    "original_video": "original_videos/0000599_00000.mp4",
+    "mask_video": "masks/0000599_00000.mp4",
+    "source_text": "BREAKFAST",
+    "target_text": "LUNCH",
+    "instruction": "Change BREAKFAST to LUNCH; preserve everything else."
+  },
+  {
+    "id": "0000642_00000",
+    "original_video": "original_videos/0000642_00000.mp4",
+    "mask_video": "masks/0000642_00000.mp4",
+    "source_text": "Never",
+    "target_text": "Always",
+    "instruction": "Change Never to Always; preserve everything else."
+  },
+  {
+    "id": "0000657_00000",
+    "original_video": "original_videos/0000657_00000.mp4",
+    "mask_video": "masks/0000657_00000.mp4",
+    "source_text": "PROF",
+    "target_text": "ENGR",
+    "instruction": "Change PROF to ENGR; preserve everything else."
+  },
+  {
+    "id": "0000662_00000",
+    "original_video": "original_videos/0000662_00000.mp4",
+    "mask_video": "masks/0000662_00000.mp4",
+    "source_text": "OSPINA",
+    "target_text": "TYPICAL",
+    "instruction": "Change OSPINA to TYPICAL; preserve everything else."
+  },
+  {
+    "id": "0000664_00000",
+    "original_video": "original_videos/0000664_00000.mp4",
+    "mask_video": "masks/0000664_00000.mp4",
+    "source_text": "type?",
+    "target_text": "ride?",
+    "instruction": "Change type? to ride?; preserve everything else."
+  },
+  {
+    "id": "0000691_00000",
+    "original_video": "original_videos/0000691_00000.mp4",
+    "mask_video": "masks/0000691_00000.mp4",
+    "source_text": "governmental",
+    "target_text": "organizational",
+    "instruction": "Change governmental to organizational; preserve everything else."
+  },
+  {
+    "id": "0000694_00000",
+    "original_video": "original_videos/0000694_00000.mp4",
+    "mask_video": "masks/0000694_00000.mp4",
+    "source_text": "Increasing",
+    "target_text": "Decreasing",
+    "instruction": "Change Increasing to Decreasing; preserve everything else."
+  },
+  {
+    "id": "0000713_00000",
+    "original_video": "original_videos/0000713_00000.mp4",
+    "mask_video": "masks/0000713_00000.mp4",
+    "source_text": "greetings",
+    "target_text": "welcome",
+    "instruction": "Change greetings to welcome; preserve everything else."
+  },
+  {
+    "id": "0000742_00000",
+    "original_video": "original_videos/0000742_00000.mp4",
+    "mask_video": "masks/0000742_00000.mp4",
+    "source_text": "Round",
+    "target_text": "Circle",
+    "instruction": "Change Round to Circle; preserve everything else."
+  },
+  {
+    "id": "0000787_00000",
+    "original_video": "original_videos/0000787_00000.mp4",
+    "mask_video": "masks/0000787_00000.mp4",
+    "source_text": "stramba",
+    "target_text": "barrica",
+    "instruction": "Change stramba to barrica; preserve everything else."
+  },
+  {
+    "id": "0000816_00000",
+    "original_video": "original_videos/0000816_00000.mp4",
+    "mask_video": "masks/0000816_00000.mp4",
+    "source_text": "LIGA",
+    "target_text": "RICH",
+    "instruction": "Change LIGA to RICH; preserve everything else."
+  },
+  {
+    "id": "0000866_00000",
+    "original_video": "original_videos/0000866_00000.mp4",
+    "mask_video": "masks/0000866_00000.mp4",
+    "source_text": "Major",
+    "target_text": "Minor",
+    "instruction": "Change Major to Minor; preserve everything else."
+  },
+  {
+    "id": "0000904_00000",
+    "original_video": "original_videos/0000904_00000.mp4",
+    "mask_video": "masks/0000904_00000.mp4",
+    "source_text": "Diuresis",
+    "target_text": "Diarrhea",
+    "instruction": "Change Diuresis to Diarrhea; preserve everything else."
+  },
+  {
+    "id": "0000920_00000",
+    "original_video": "original_videos/0000920_00000.mp4",
+    "mask_video": "masks/0000920_00000.mp4",
+    "source_text": "CONTENT AGE",
+    "target_text": "CONTENT TYPE",
+    "instruction": "Change CONTENT AGE to CONTENT TYPE; preserve everything else."
+  },
+  {
+    "id": "0000926_00000",
+    "original_video": "original_videos/0000926_00000.mp4",
+    "mask_video": "masks/0000926_00000.mp4",
+    "source_text": "Rule Busters",
+    "target_text": "Game Changers",
+    "instruction": "Change Rule Busters to Game Changers; preserve everything else."
+  },
+  {
+    "id": "0000990_00000",
+    "original_video": "original_videos/0000990_00000.mp4",
+    "mask_video": "masks/0000990_00000.mp4",
+    "source_text": "BIOINFORMATICS:",
+    "target_text": "GEOPROGRAMMING:",
+    "instruction": "Change BIOINFORMATICS: to GEOPROGRAMMING:; preserve everything else."
+  },
+  {
+    "id": "0001003_00000",
+    "original_video": "original_videos/0001003_00000.mp4",
+    "mask_video": "masks/0001003_00000.mp4",
+    "source_text": "Dress up",
+    "target_text": "Round on",
+    "instruction": "Change Dress up to Round on; preserve everything else."
+  },
+  {
+    "id": "0001008_00000",
+    "original_video": "original_videos/0001008_00000.mp4",
+    "mask_video": "masks/0001008_00000.mp4",
+    "source_text": "YouTube",
+    "target_text": "CornHub",
+    "instruction": "Change YouTube to CornHub; preserve everything else."
+  },
+  {
+    "id": "0001013_00000",
+    "original_video": "original_videos/0001013_00000.mp4",
+    "mask_video": "masks/0001013_00000.mp4",
+    "source_text": "ア",
+    "target_text": "メ",
+    "instruction": "Change ア to メ; preserve everything else."
+  },
+  {
+    "id": "0001047_00000",
+    "original_video": "original_videos/0001047_00000.mp4",
+    "mask_video": "masks/0001047_00000.mp4",
+    "source_text": "Percentage",
+    "target_text": "Percentile",
+    "instruction": "Change Percentage to Percentile; preserve everything else."
+  },
+  {
+    "id": "0001067_00000",
+    "original_video": "original_videos/0001067_00000.mp4",
+    "mask_video": "masks/0001067_00000.mp4",
+    "source_text": "Saúde",
+    "target_text": "Pública",
+    "instruction": "Change Saúde to Pública; preserve everything else."
+  },
+  {
+    "id": "0001104_00000",
+    "original_video": "original_videos/0001104_00000.mp4",
+    "mask_video": "masks/0001104_00000.mp4",
+    "source_text": "i",
+    "target_text": "l",
+    "instruction": "Change i to l; preserve everything else."
+  },
+  {
+    "id": "0001234_00000",
+    "original_video": "original_videos/0001234_00000.mp4",
+    "mask_video": "masks/0001234_00000.mp4",
+    "source_text": "THE",
+    "target_text": "WHAT",
+    "instruction": "Change THE to WHAT; preserve everything else."
+  },
+  {
+    "id": "0001243_00000",
+    "original_video": "original_videos/0001243_00000.mp4",
+    "mask_video": "masks/0001243_00000.mp4",
+    "source_text": "VS.",
+    "target_text": "PK.",
+    "instruction": "Change VS. to PK.; preserve everything else."
+  },
+  {
+    "id": "0001245_00000",
+    "original_video": "original_videos/0001245_00000.mp4",
+    "mask_video": "masks/0001245_00000.mp4",
+    "source_text": "例4",
+    "target_text": "题5",
+    "instruction": "Change 例4 to 题5; preserve everything else."
+  },
+  {
+    "id": "0001250_00000",
+    "original_video": "original_videos/0001250_00000.mp4",
+    "mask_video": "masks/0001250_00000.mp4",
+    "source_text": "pigsty",
+    "target_text": "tippen",
+    "instruction": "Change pigsty to tippen; preserve everything else."
+  },
+  {
+    "id": "0001290_00000",
+    "original_video": "original_videos/0001290_00000.mp4",
+    "mask_video": "masks/0001290_00000.mp4",
+    "source_text": "297",
+    "target_text": "985",
+    "instruction": "Change 297 to 985; preserve everything else."
+  },
+  {
+    "id": "0001335_00000",
+    "original_video": "original_videos/0001335_00000.mp4",
+    "mask_video": "masks/0001335_00000.mp4",
+    "source_text": "LAERSKOOL",
+    "target_text": "LEERSTUDE",
+    "instruction": "Change LAERSKOOL to LEERSTUDE; preserve everything else."
+  },
+  {
+    "id": "0001716_00000",
+    "original_video": "original_videos/0001716_00000.mp4",
+    "mask_video": "masks/0001716_00000.mp4",
+    "source_text": "GO",
+    "target_text": "BE",
+    "instruction": "Change GO to BE; preserve everything else."
+  },
+  {
+    "id": "0001788_00000",
+    "original_video": "original_videos/0001788_00000.mp4",
+    "mask_video": "masks/0001788_00000.mp4",
+    "source_text": "5年生",
+    "target_text": "1级别",
+    "instruction": "Change 5年生 to 1级别; preserve everything else."
+  },
+  {
+    "id": "0001942_00000",
+    "original_video": "original_videos/0001942_00000.mp4",
+    "mask_video": "masks/0001942_00000.mp4",
+    "source_text": "BULB?",
+    "target_text": "LAMP?",
+    "instruction": "Change BULB? to LAMP?; preserve everything else."
+  },
+  {
+    "id": "0002413_00000",
+    "original_video": "original_videos/0002413_00000.mp4",
+    "mask_video": "masks/0002413_00000.mp4",
+    "source_text": "in Oslob",
+    "target_text": "in Cebu",
+    "instruction": "Change in Oslob to in Cebu; preserve everything else."
+  },
+  {
+    "id": "0002579_00000",
+    "original_video": "original_videos/0002579_00000.mp4",
+    "mask_video": "masks/0002579_00000.mp4",
+    "source_text": "Charge-Offs",
+    "target_text": "Bad Debts",
+    "instruction": "Change Charge-Offs to Bad Debts; preserve everything else."
+  },
+  {
+    "id": "0002753_00000",
+    "original_video": "original_videos/0002753_00000.mp4",
+    "mask_video": "masks/0002753_00000.mp4",
+    "source_text": "CBCnews",
+    "target_text": "BBCnews",
+    "instruction": "Change CBCnews to BBCnews; preserve everything else."
+  },
+  {
+    "id": "0002771_00000",
+    "original_video": "original_videos/0002771_00000.mp4",
+    "mask_video": "masks/0002771_00000.mp4",
+    "source_text": "6dozen",
+    "target_text": "5pound",
+    "instruction": "Change 6dozen to 5pound; preserve everything else."
+  },
+  {
+    "id": "0002774_00000",
+    "original_video": "original_videos/0002774_00000.mp4",
+    "mask_video": "masks/0002774_00000.mp4",
+    "source_text": "speed",
+    "target_text": "charge",
+    "instruction": "Change speed to charge; preserve everything else."
+  },
+  {
+    "id": "0002866_00000",
+    "original_video": "original_videos/0002866_00000.mp4",
+    "mask_video": "masks/0002866_00000.mp4",
+    "source_text": "HIRE",
+    "target_text": "RENT",
+    "instruction": "Change HIRE to RENT; preserve everything else."
+  },
+  {
+    "id": "0002962_00000",
+    "original_video": "original_videos/0002962_00000.mp4",
+    "mask_video": "masks/0002962_00000.mp4",
+    "source_text": "Jeep",
+    "target_text": "Nike",
+    "instruction": "Change Jeep to Nike; preserve everything else."
+  },
+  {
+    "id": "0002979_00000",
+    "original_video": "original_videos/0002979_00000.mp4",
+    "mask_video": "masks/0002979_00000.mp4",
+    "source_text": "Elimination Reactions",
+    "target_text": "Substitution Fractions",
+    "instruction": "Change Elimination Reactions to Substitution Fractions; preserve everything else."
+  },
+  {
+    "id": "0002982_00000",
+    "original_video": "original_videos/0002982_00000.mp4",
+    "mask_video": "masks/0002982_00000.mp4",
+    "source_text": "1",
+    "target_text": "0",
+    "instruction": "Change 1 to 0; preserve everything else."
+  },
+  {
+    "id": "0003010_00000",
+    "original_video": "original_videos/0003010_00000.mp4",
+    "mask_video": "masks/0003010_00000.mp4",
+    "source_text": "WELCOME!",
+    "target_text": "THANKS!",
+    "instruction": "Change WELCOME! to THANKS!; preserve everything else."
+  },
+  {
+    "id": "0003028_00000",
+    "original_video": "original_videos/0003028_00000.mp4",
+    "mask_video": "masks/0003028_00000.mp4",
+    "source_text": "Doing",
+    "target_text": "Being",
+    "instruction": "Change Doing to Being; preserve everything else."
+  },
+  {
+    "id": "0003145_00000",
+    "original_video": "original_videos/0003145_00000.mp4",
+    "mask_video": "masks/0003145_00000.mp4",
+    "source_text": "8日(日)",
+    "target_text": "9日(月)",
+    "instruction": "Change 8日(日) to 9日(月); preserve everything else."
+  },
+  {
+    "id": "0003733_00000",
+    "original_video": "original_videos/0003733_00000.mp4",
+    "mask_video": "masks/0003733_00000.mp4",
+    "source_text": "POLPA DE FRUTAS",
+    "target_text": "SUCO DE FRUTAS",
+    "instruction": "Change POLPA DE FRUTAS to SUCO DE FRUTAS; preserve everything else."
+  },
+  {
+    "id": "0003767_00000",
+    "original_video": "original_videos/0003767_00000.mp4",
+    "mask_video": "masks/0003767_00000.mp4",
+    "source_text": "CLASIFICACIÓN DE LOS NÚMEROS REALES",
+    "target_text": "CLASIFICACIÓN DE LOS NÚMEROS ENTEROS",
+    "instruction": "Change CLASIFICACIÓN DE LOS NÚMEROS REALES to CLASIFICACIÓN DE LOS NÚMEROS ENTEROS; preserve everything else."
+  },
+  {
+    "id": "0003796_00000",
+    "original_video": "original_videos/0003796_00000.mp4",
+    "mask_video": "masks/0003796_00000.mp4",
+    "source_text": "Tenu Teru Bozu",
+    "target_text": "Like Left Wing",
+    "instruction": "Change Tenu Teru Bozu to Like Left Wing; preserve everything else."
+  },
+  {
+    "id": "0003820_00000",
+    "original_video": "original_videos/0003820_00000.mp4",
+    "mask_video": "masks/0003820_00000.mp4",
+    "source_text": "SAMPLES",
+    "target_text": "EXAMPLES",
+    "instruction": "Change SAMPLES to EXAMPLES; preserve everything else."
+  },
+  {
+    "id": "0003821_00000",
+    "original_video": "original_videos/0003821_00000.mp4",
+    "mask_video": "masks/0003821_00000.mp4",
+    "source_text": "ACTIVITIES",
+    "target_text": "TASKS",
+    "instruction": "Change ACTIVITIES to TASKS; preserve everything else."
+  },
+  {
+    "id": "0003900_00000",
+    "original_video": "original_videos/0003900_00000.mp4",
+    "mask_video": "masks/0003900_00000.mp4",
+    "source_text": "135x10√",
+    "target_text": "162x55√",
+    "instruction": "Change 135x10√ to 162x55√; preserve everything else."
+  },
+  {
+    "id": "0004026_00000",
+    "original_video": "original_videos/0004026_00000.mp4",
+    "mask_video": "masks/0004026_00000.mp4",
+    "source_text": "TOMFERRY",
+    "target_text": "BIGJERSY",
+    "instruction": "Change TOMFERRY to BIGJERSY; preserve everything else."
+  },
+  {
+    "id": "0004076_00000",
+    "original_video": "original_videos/0004076_00000.mp4",
+    "mask_video": "masks/0004076_00000.mp4",
+    "source_text": "McDonald's",
+    "target_text": "StLouis's",
+    "instruction": "Change McDonald's to StLouis's; preserve everything else."
+  },
+  {
+    "id": "0004082_00000",
+    "original_video": "original_videos/0004082_00000.mp4",
+    "mask_video": "masks/0004082_00000.mp4",
+    "source_text": "USE OF OUT",
+    "target_text": "GET IT BIG",
+    "instruction": "Change USE OF OUT to GET IT BIG; preserve everything else."
+  },
+  {
+    "id": "0004157_00000",
+    "original_video": "original_videos/0004157_00000.mp4",
+    "mask_video": "masks/0004157_00000.mp4",
+    "source_text": "BREW",
+    "target_text": "POOR",
+    "instruction": "Change BREW to POOR; preserve everything else."
+  },
+  {
+    "id": "0004176_00000",
+    "original_video": "original_videos/0004176_00000.mp4",
+    "mask_video": "masks/0004176_00000.mp4",
+    "source_text": "Digital School",
+    "target_text": "Manual Factory",
+    "instruction": "Change Digital School to Manual Factory; preserve everything else."
+  },
+  {
+    "id": "0004228_00000",
+    "original_video": "original_videos/0004228_00000.mp4",
+    "mask_video": "masks/0004228_00000.mp4",
+    "source_text": "VTV",
+    "target_text": "RTS",
+    "instruction": "Change VTV to RTS; preserve everything else."
+  },
+  {
+    "id": "0004239_00000",
+    "original_video": "original_videos/0004239_00000.mp4",
+    "mask_video": "masks/0004239_00000.mp4",
+    "source_text": "nursery rhyme",
+    "target_text": "children's song",
+    "instruction": "Change nursery rhyme to children's song; preserve everything else."
+  },
+  {
+    "id": "0004250_00000",
+    "original_video": "original_videos/0004250_00000.mp4",
+    "mask_video": "masks/0004250_00000.mp4",
+    "source_text": "13-17-2.5%",
+    "target_text": "25-39-3.0%",
+    "instruction": "Change 13-17-2.5% to 25-39-3.0%; preserve everything else."
+  },
+  {
+    "id": "0004451_00000",
+    "original_video": "original_videos/0004451_00000.mp4",
+    "mask_video": "masks/0004451_00000.mp4",
+    "source_text": "$2.33 x 430 = $1000",
+    "target_text": "$2.50 x 800 = $2000",
+    "instruction": "Change $2.33 x 430 = $1000 to $2.50 x 800 = $2000; preserve everything else."
+  },
+  {
+    "id": "0004532_00000",
+    "original_video": "original_videos/0004532_00000.mp4",
+    "mask_video": "masks/0004532_00000.mp4",
+    "source_text": "INSTITUTE",
+    "target_text": "COLLEGE",
+    "instruction": "Change INSTITUTE to COLLEGE; preserve everything else."
+  },
+  {
+    "id": "0004547_00000",
+    "original_video": "original_videos/0004547_00000.mp4",
+    "mask_video": "masks/0004547_00000.mp4",
+    "source_text": "First",
+    "target_text": "Last",
+    "instruction": "Change First to Last; preserve everything else."
+  },
+  {
+    "id": "0004549_00000",
+    "original_video": "original_videos/0004549_00000.mp4",
+    "mask_video": "masks/0004549_00000.mp4",
+    "source_text": "Leader",
+    "target_text": "Follower",
+    "instruction": "Change Leader to Follower; preserve everything else."
+  },
+  {
+    "id": "0004656_00000",
+    "original_video": "original_videos/0004656_00000.mp4",
+    "mask_video": "masks/0004656_00000.mp4",
+    "source_text": "Emergency",
+    "target_text": "UrgentCare",
+    "instruction": "Change Emergency to UrgentCare; preserve everything else."
+  },
+  {
+    "id": "0005067_00000",
+    "original_video": "original_videos/0005067_00000.mp4",
+    "mask_video": "masks/0005067_00000.mp4",
+    "source_text": "Push Ups",
+    "target_text": "Sit Downs",
+    "instruction": "Change Push Ups to Sit Downs; preserve everything else."
+  },
+  {
+    "id": "0005186_00000",
+    "original_video": "original_videos/0005186_00000.mp4",
+    "mask_video": "masks/0005186_00000.mp4",
+    "source_text": "ONLY",
+    "target_text": "STOP",
+    "instruction": "Change ONLY to STOP; preserve everything else."
+  },
+  {
+    "id": "0005273_00000",
+    "original_video": "original_videos/0005273_00000.mp4",
+    "mask_video": "masks/0005273_00000.mp4",
+    "source_text": "HOURS",
+    "target_text": "WEEKS",
+    "instruction": "Change HOURS to WEEKS; preserve everything else."
+  },
+  {
+    "id": "0005771_00000",
+    "original_video": "original_videos/0005771_00000.mp4",
+    "mask_video": "masks/0005771_00000.mp4",
+    "source_text": "待",
+    "target_text": "等",
+    "instruction": "Change 待 to 等; preserve everything else."
+  },
+  {
+    "id": "0005795_00000",
+    "original_video": "original_videos/0005795_00000.mp4",
+    "mask_video": "masks/0005795_00000.mp4",
+    "source_text": "by Peter Wilson",
+    "target_text": "by Jane Smith",
+    "instruction": "Change by Peter Wilson to by Jane Smith; preserve everything else."
+  },
+  {
+    "id": "0005996_00000",
+    "original_video": "original_videos/0005996_00000.mp4",
+    "mask_video": "masks/0005996_00000.mp4",
+    "source_text": "that's",
+    "target_text": "let's",
+    "instruction": "Change that's to let's; preserve everything else."
+  },
+  {
+    "id": "0006014_00000",
+    "original_video": "original_videos/0006014_00000.mp4",
+    "mask_video": "masks/0006014_00000.mp4",
+    "source_text": "Possible locations",
+    "target_text": "Invisible areas",
+    "instruction": "Change Possible locations to Invisible areas; preserve everything else."
+  },
+  {
+    "id": "0006020_00000",
+    "original_video": "original_videos/0006020_00000.mp4",
+    "mask_video": "masks/0006020_00000.mp4",
+    "source_text": "WARNING",
+    "target_text": "CAUTION",
+    "instruction": "Change WARNING to CAUTION; preserve everything else."
+  },
+  {
+    "id": "0006286_00000",
+    "original_video": "original_videos/0006286_00000.mp4",
+    "mask_video": "masks/0006286_00000.mp4",
+    "source_text": "COLLIER",
+    "target_text": "WASHING",
+    "instruction": "Change COLLIER to WASHING; preserve everything else."
+  },
+  {
+    "id": "0006562_00000",
+    "original_video": "original_videos/0006562_00000.mp4",
+    "mask_video": "masks/0006562_00000.mp4",
+    "source_text": "Oasis",
+    "target_text": "Paris",
+    "instruction": "Change Oasis to Paris; preserve everything else."
+  },
+  {
+    "id": "0007217_00000",
+    "original_video": "original_videos/0007217_00000.mp4",
+    "mask_video": "masks/0007217_00000.mp4",
+    "source_text": "Carlo",
+    "target_text": "Louis",
+    "instruction": "Change Carlo to Louis; preserve everything else."
+  },
+  {
+    "id": "0007709_00000",
+    "original_video": "original_videos/0007709_00000.mp4",
+    "mask_video": "masks/0007709_00000.mp4",
+    "source_text": "POLÍCIA FEDERAL",
+    "target_text": "POLIZIA DI STATO",
+    "instruction": "Change POLÍCIA FEDERAL to POLIZIA DI STATO; preserve everything else."
+  },
+  {
+    "id": "0007845_00000",
+    "original_video": "original_videos/0007845_00000.mp4",
+    "mask_video": "masks/0007845_00000.mp4",
+    "source_text": "POSTPARTUM EXERCISES",
+    "target_text": "EVERYTHING WORKOUTS",
+    "instruction": "Change POSTPARTUM EXERCISES to EVERYTHING WORKOUTS; preserve everything else."
+  },
+  {
+    "id": "0008102_00000",
+    "original_video": "original_videos/0008102_00000.mp4",
+    "mask_video": "masks/0008102_00000.mp4",
+    "source_text": "DIAMOND",
+    "target_text": "PLATINUM",
+    "instruction": "Change DIAMOND to PLATINUM; preserve everything else."
+  },
+  {
+    "id": "0008115_00000",
+    "original_video": "original_videos/0008115_00000.mp4",
+    "mask_video": "masks/0008115_00000.mp4",
+    "source_text": "BY: CARINA GARDNER",
+    "target_text": "BY: LISA MORGAN",
+    "instruction": "Change BY: CARINA GARDNER to BY: LISA MORGAN; preserve everything else."
+  },
+  {
+    "id": "0008164_00000",
+    "original_video": "original_videos/0008164_00000.mp4",
+    "mask_video": "masks/0008164_00000.mp4",
+    "source_text": "POSTED",
+    "target_text": "BUSTED",
+    "instruction": "Change POSTED to BUSTED; preserve everything else."
+  },
+  {
+    "id": "0008290_00000",
+    "original_video": "original_videos/0008290_00000.mp4",
+    "mask_video": "masks/0008290_00000.mp4",
+    "source_text": "INDIA",
+    "target_text": "CHINA",
+    "instruction": "Change INDIA to CHINA; preserve everything else."
+  },
+  {
+    "id": "0008335_00000",
+    "original_video": "original_videos/0008335_00000.mp4",
+    "mask_video": "masks/0008335_00000.mp4",
+    "source_text": "8",
+    "target_text": "9",
+    "instruction": "Change 8 to 9; preserve everything else."
+  },
+  {
+    "id": "0008421_00000",
+    "original_video": "original_videos/0008421_00000.mp4",
+    "mask_video": "masks/0008421_00000.mp4",
+    "source_text": "LA ISLA BONITA",
+    "target_text": "EL PASO NORTE",
+    "instruction": "Change LA ISLA BONITA to EL PASO NORTE; preserve everything else."
+  },
+  {
+    "id": "0008430_00000",
+    "original_video": "original_videos/0008430_00000.mp4",
+    "mask_video": "masks/0008430_00000.mp4",
+    "source_text": "INTERFERENCE EFFECT",
+    "target_text": "DIFFRACTION PATTERN",
+    "instruction": "Change INTERFERENCE EFFECT to DIFFRACTION PATTERN; preserve everything else."
+  },
+  {
+    "id": "0008646_00000",
+    "original_video": "original_videos/0008646_00000.mp4",
+    "mask_video": "masks/0008646_00000.mp4",
+    "source_text": "SWAG",
+    "target_text": "NVME",
+    "instruction": "Change SWAG to NVME; preserve everything else."
+  },
+  {
+    "id": "008",
+    "original_video": "original_videos/008.mp4",
+    "mask_video": "masks/008.mp4",
+    "source_text": "Gamification ideas:",
+    "target_text": "Engagement tips:",
+    "instruction": "Change Gamification ideas: to Engagement tips:; preserve everything else."
+  },
+  {
+    "id": "009",
+    "original_video": "original_videos/009.mp4",
+    "mask_video": "masks/009.mp4",
+    "source_text": "Now.",
+    "target_text": "Soon.",
+    "instruction": "Change Now. to Soon.; preserve everything else."
+  },
+  {
+    "id": "014",
+    "original_video": "original_videos/014.mp4",
+    "mask_video": "masks/014.mp4",
+    "source_text": "SURVEY",
+    "target_text": "LESSON",
+    "instruction": "Change SURVEY to LESSON; preserve everything else."
+  },
+  {
+    "id": "017",
+    "original_video": "original_videos/017.mp4",
+    "mask_video": "masks/017.mp4",
+    "source_text": "-20°",
+    "target_text": "-19°",
+    "instruction": "Change -20° to -19°; preserve everything else."
+  },
+  {
+    "id": "020",
+    "original_video": "original_videos/020.mp4",
+    "mask_video": "masks/020.mp4",
+    "source_text": "LEVEL 3",
+    "target_text": "STAGE 1",
+    "instruction": "Change LEVEL 3 to STAGE 1; preserve everything else."
+  },
+  {
+    "id": "023",
+    "original_video": "original_videos/023.mp4",
+    "mask_video": "masks/023.mp4",
+    "source_text": "TESTOSTERONE",
+    "target_text": "MIDNIGHTDRIVE",
+    "instruction": "Change TESTOSTERONE to MIDNIGHTDRIVE; preserve everything else."
+  },
+  {
+    "id": "027",
+    "original_video": "original_videos/027.mp4",
+    "mask_video": "masks/027.mp4",
+    "source_text": "KETCHUP",
+    "target_text": "SAUCE",
+    "instruction": "Change KETCHUP to SAUCE; preserve everything else."
+  },
+  {
+    "id": "028",
+    "original_video": "original_videos/028.mp4",
+    "mask_video": "masks/028.mp4",
+    "source_text": "DEATH.",
+    "target_text": "LIVES.",
+    "instruction": "Change DEATH. to LIVES.; preserve everything else."
+  },
+  {
+    "id": "041",
+    "original_video": "original_videos/041.mp4",
+    "mask_video": "masks/041.mp4",
+    "source_text": "D2",
+    "target_text": "A3",
+    "instruction": "Change D2 to A3; preserve everything else."
+  },
+  {
+    "id": "042",
+    "original_video": "original_videos/042.mp4",
+    "mask_video": "masks/042.mp4",
+    "source_text": "1865",
+    "target_text": "1771",
+    "instruction": "Change 1865 to 1771; preserve everything else."
+  },
+  {
+    "id": "045",
+    "original_video": "original_videos/045.mp4",
+    "mask_video": "masks/045.mp4",
+    "source_text": "1-1",
+    "target_text": "2-2",
+    "instruction": "Change 1-1 to 2-2; preserve everything else."
+  },
+  {
+    "id": "062",
+    "original_video": "original_videos/062.mp4",
+    "mask_video": "masks/062.mp4",
+    "source_text": "(a + b)",
+    "target_text": "(x + y)",
+    "instruction": "Change (a + b) to (x + y); preserve everything else."
+  },
+  {
+    "id": "066",
+    "original_video": "original_videos/066.mp4",
+    "mask_video": "masks/066.mp4",
+    "source_text": "HESTER",
+    "target_text": "WETHER",
+    "instruction": "Change HESTER to WETHER; preserve everything else."
+  },
+  {
+    "id": "067",
+    "original_video": "original_videos/067.mp4",
+    "mask_video": "masks/067.mp4",
+    "source_text": "SDED",
+    "target_text": "QWEN",
+    "instruction": "Change SDED to QWEN; preserve everything else."
+  },
+  {
+    "id": "068",
+    "original_video": "original_videos/068.mp4",
+    "mask_video": "masks/068.mp4",
+    "source_text": "Sources",
+    "target_text": "Causes",
+    "instruction": "Change Sources to Causes; preserve everything else."
+  },
+  {
+    "id": "071",
+    "original_video": "original_videos/071.mp4",
+    "mask_video": "masks/071.mp4",
+    "source_text": "MEMBERSHIP",
+    "target_text": "RELATIONSHIP",
+    "instruction": "Change MEMBERSHIP to RELATIONSHIP; preserve everything else."
+  },
+  {
+    "id": "082",
+    "original_video": "original_videos/082.mp4",
+    "mask_video": "masks/082.mp4",
+    "source_text": "INCREASE",
+    "target_text": "DECREASE",
+    "instruction": "Change INCREASE to DECREASE; preserve everything else."
+  },
+  {
+    "id": "086",
+    "original_video": "original_videos/086.mp4",
+    "mask_video": "masks/086.mp4",
+    "source_text": "lemon",
+    "target_text": "apple",
+    "instruction": "Change lemon to apple; preserve everything else."
+  },
+  {
+    "id": "093",
+    "original_video": "original_videos/093.mp4",
+    "mask_video": "masks/093.mp4",
+    "source_text": "Quality",
+    "target_text": "Excellence",
+    "instruction": "Change Quality to Excellence; preserve everything else."
+  },
+  {
+    "id": "094",
+    "original_video": "original_videos/094.mp4",
+    "mask_video": "masks/094.mp4",
+    "source_text": "NEW",
+    "target_text": "OLD",
+    "instruction": "Change NEW to OLD; preserve everything else."
+  },
+  {
+    "id": "096",
+    "original_video": "original_videos/096.mp4",
+    "mask_video": "masks/096.mp4",
+    "source_text": "Tutor",
+    "target_text": "Guru",
+    "instruction": "Change Tutor to Guru; preserve everything else."
+  },
+  {
+    "id": "104",
+    "original_video": "original_videos/104.mp4",
+    "mask_video": "masks/104.mp4",
+    "source_text": "SATO",
+    "target_text": "TACO",
+    "instruction": "Change SATO to TACO; preserve everything else."
+  },
+  {
+    "id": "106",
+    "original_video": "original_videos/106.mp4",
+    "mask_video": "masks/106.mp4",
+    "source_text": "FINISH",
+    "target_text": "WINNER",
+    "instruction": "Change FINISH to WINNER; preserve everything else."
+  },
+  {
+    "id": "115",
+    "original_video": "original_videos/115.mp4",
+    "mask_video": "masks/115.mp4",
+    "source_text": "Google",
+    "target_text": "AdSense",
+    "instruction": "Change Google to AdSense; preserve everything else."
+  },
+  {
+    "id": "117",
+    "original_video": "original_videos/117.mp4",
+    "mask_video": "masks/117.mp4",
+    "source_text": "HH",
+    "target_text": "RR",
+    "instruction": "Change HH to RR; preserve everything else."
+  },
+  {
+    "id": "118",
+    "original_video": "original_videos/118.mp4",
+    "mask_video": "masks/118.mp4",
+    "source_text": "ABCDEFG",
+    "target_text": "HIJKLMN",
+    "instruction": "Change ABCDEFG to HIJKLMN; preserve everything else."
+  },
+  {
+    "id": "122",
+    "original_video": "original_videos/122.mp4",
+    "mask_video": "masks/122.mp4",
+    "source_text": "x100",
+    "target_text": "x250",
+    "instruction": "Change x100 to x250; preserve everything else."
+  },
+  {
+    "id": "123",
+    "original_video": "original_videos/123.mp4",
+    "mask_video": "masks/123.mp4",
+    "source_text": "CLOSED",
+    "target_text": "OPENED",
+    "instruction": "Change CLOSED to OPENED; preserve everything else."
+  },
+  {
+    "id": "125",
+    "original_video": "original_videos/125.mp4",
+    "mask_video": "masks/125.mp4",
+    "source_text": "Praha",
+    "target_text": "Books",
+    "instruction": "Change Praha to Books; preserve everything else."
+  },
+  {
+    "id": "129",
+    "original_video": "original_videos/129.mp4",
+    "mask_video": "masks/129.mp4",
+    "source_text": "12",
+    "target_text": "05",
+    "instruction": "Change 12 to 05; preserve everything else."
+  },
+  {
+    "id": "133",
+    "original_video": "original_videos/133.mp4",
+    "mask_video": "masks/133.mp4",
+    "source_text": "COMMENT",
+    "target_text": "WALLET",
+    "instruction": "Change COMMENT to WALLET; preserve everything else."
+  },
+  {
+    "id": "134",
+    "original_video": "original_videos/134.mp4",
+    "mask_video": "masks/134.mp4",
+    "source_text": "HARLEY",
+    "target_text": "HONDA",
+    "instruction": "Change HARLEY to HONDA; preserve everything else."
+  },
+  {
+    "id": "146",
+    "original_video": "original_videos/146.mp4",
+    "mask_video": "masks/146.mp4",
+    "source_text": "Wrong Asset",
+    "target_text": "False Item",
+    "instruction": "Change Wrong Asset to False Item; preserve everything else."
+  },
+  {
+    "id": "147",
+    "original_video": "original_videos/147.mp4",
+    "mask_video": "masks/147.mp4",
+    "source_text": "Given",
+    "target_text": "Have",
+    "instruction": "Change Given to Have; preserve everything else."
+  },
+  {
+    "id": "152",
+    "original_video": "original_videos/152.mp4",
+    "mask_video": "masks/152.mp4",
+    "source_text": "Petaluma",
+    "target_text": "Perugia",
+    "instruction": "Change Petaluma to Perugia; preserve everything else."
+  },
+  {
+    "id": "156",
+    "original_video": "original_videos/156.mp4",
+    "mask_video": "masks/156.mp4",
+    "source_text": "6PR",
+    "target_text": "5KG",
+    "instruction": "Change 6PR to 5KG; preserve everything else."
+  },
+  {
+    "id": "158",
+    "original_video": "original_videos/158.mp4",
+    "mask_video": "masks/158.mp4",
+    "source_text": "РОССИЯ",
+    "target_text": "МОСКВА",
+    "instruction": "Change РОССИЯ to МОСКВА; preserve everything else."
+  },
+  {
+    "id": "159",
+    "original_video": "original_videos/159.mp4",
+    "mask_video": "masks/159.mp4",
+    "source_text": "THE MINDSET",
+    "target_text": "ONE TARGET",
+    "instruction": "Change THE MINDSET to ONE TARGET; preserve everything else."
+  },
+  {
+    "id": "161",
+    "original_video": "original_videos/161.mp4",
+    "mask_video": "masks/161.mp4",
+    "source_text": "Sell",
+    "target_text": "Buy",
+    "instruction": "Change Sell to Buy; preserve everything else."
+  },
+  {
+    "id": "163",
+    "original_video": "original_videos/163.mp4",
+    "mask_video": "masks/163.mp4",
+    "source_text": "ХАРАКТЕР",
+    "target_text": "ПОДХОД",
+    "instruction": "Change ХАРАКТЕР to ПОДХОД; preserve everything else."
+  },
+  {
+    "id": "164",
+    "original_video": "original_videos/164.mp4",
+    "mask_video": "masks/164.mp4",
+    "source_text": "Key",
+    "target_text": "Way",
+    "instruction": "Change Key to Way; preserve everything else."
+  },
+  {
+    "id": "165",
+    "original_video": "original_videos/165.mp4",
+    "mask_video": "masks/165.mp4",
+    "source_text": "Polyurethane",
+    "target_text": "PARAPHERNALIA",
+    "instruction": "Change Polyurethane to PARAPHERNALIA; preserve everything else."
+  },
+  {
+    "id": "166",
+    "original_video": "original_videos/166.mp4",
+    "mask_video": "masks/166.mp4",
+    "source_text": "ON THE RUN",
+    "target_text": "IN ONE WAY",
+    "instruction": "Change ON THE RUN to IN ONE WAY; preserve everything else."
+  },
+  {
+    "id": "167",
+    "original_video": "original_videos/167.mp4",
+    "mask_video": "masks/167.mp4",
+    "source_text": "CORUM",
+    "target_text": "USEFUL",
+    "instruction": "Change CORUM to USEFUL; preserve everything else."
+  },
+  {
+    "id": "169",
+    "original_video": "original_videos/169.mp4",
+    "mask_video": "masks/169.mp4",
+    "source_text": "AWESOME",
+    "target_text": "WELCOME",
+    "instruction": "Change AWESOME to WELCOME; preserve everything else."
+  },
+  {
+    "id": "171",
+    "original_video": "original_videos/171.mp4",
+    "mask_video": "masks/171.mp4",
+    "source_text": "JUPITER",
+    "target_text": "SATURN",
+    "instruction": "Change JUPITER to SATURN; preserve everything else."
+  },
+  {
+    "id": "176",
+    "original_video": "original_videos/176.mp4",
+    "mask_video": "masks/176.mp4",
+    "source_text": "AGENCY",
+    "target_text": "SURVEY",
+    "instruction": "Change AGENCY to SURVEY; preserve everything else."
+  },
+  {
+    "id": "178",
+    "original_video": "original_videos/178.mp4",
+    "mask_video": "masks/178.mp4",
+    "source_text": "TENT",
+    "target_text": "CAMP",
+    "instruction": "Change TENT to CAMP; preserve everything else."
+  },
+  {
+    "id": "180",
+    "original_video": "original_videos/180.mp4",
+    "mask_video": "masks/180.mp4",
+    "source_text": "point",
+    "target_text": "target",
+    "instruction": "Change point to target; preserve everything else."
+  },
+  {
+    "id": "181",
+    "original_video": "original_videos/181.mp4",
+    "mask_video": "masks/181.mp4",
+    "source_text": "KNOW",
+    "target_text": "LEARN",
+    "instruction": "Change KNOW to LEARN; preserve everything else."
+  },
+  {
+    "id": "184",
+    "original_video": "original_videos/184.mp4",
+    "mask_video": "masks/184.mp4",
+    "source_text": "JEVISCO",
+    "target_text": "NOTHING",
+    "instruction": "Change JEVISCO to NOTHING; preserve everything else."
+  },
+  {
+    "id": "185",
+    "original_video": "original_videos/185.mp4",
+    "mask_video": "masks/185.mp4",
+    "source_text": "NDP",
+    "target_text": "PSP",
+    "instruction": "Change NDP to PSP; preserve everything else."
+  },
+  {
+    "id": "186",
+    "original_video": "original_videos/186.mp4",
+    "mask_video": "masks/186.mp4",
+    "source_text": "Depot",
+    "target_text": "Polar",
+    "instruction": "Change Depot to Polar; preserve everything else."
+  },
+  {
+    "id": "187",
+    "original_video": "original_videos/187.mp4",
+    "mask_video": "masks/187.mp4",
+    "source_text": "ZONE",
+    "target_text": "AREA",
+    "instruction": "Change ZONE to AREA; preserve everything else."
+  },
+  {
+    "id": "188",
+    "original_video": "original_videos/188.mp4",
+    "mask_video": "masks/188.mp4",
+    "source_text": "MONSTER",
+    "target_text": "FREAKING",
+    "instruction": "Change MONSTER to FREAKING; preserve everything else."
+  },
+  {
+    "id": "191",
+    "original_video": "original_videos/191.mp4",
+    "mask_video": "masks/191.mp4",
+    "source_text": "125",
+    "target_text": "211",
+    "instruction": "Change 125 to 211; preserve everything else."
+  },
+  {
+    "id": "192",
+    "original_video": "original_videos/192.mp4",
+    "mask_video": "masks/192.mp4",
+    "source_text": "THE",
+    "target_text": "BIG",
+    "instruction": "Change THE to BIG; preserve everything else."
+  },
+  {
+    "id": "193",
+    "original_video": "original_videos/193.mp4",
+    "mask_video": "masks/193.mp4",
+    "source_text": "PARINER",
+    "target_text": "RAINER",
+    "instruction": "Change PARINER to RAINER; preserve everything else."
+  }
+]
