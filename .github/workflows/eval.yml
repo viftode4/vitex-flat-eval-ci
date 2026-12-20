@@ -12,6 +12,11 @@ on:
         required: false
         default: '5'
         type: string
+      nshards:
+        description: 'total shard count the records are split into'
+        required: false
+        default: '20'
+        type: string
 jobs:
   shard:
     runs-on: ubuntu-latest
@@ -35,11 +40,12 @@ jobs:
       - name: Run shard
         env:
           SHARD: ${{ matrix.shard }}
+          NSHARDS: ${{ inputs.nshards || '20' }}
           # LPIPS loads trusted .pth weights via torch.load; torch>=2.6 defaults to weights_only=True and fails on them
           TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD: "1"
         run: |
           echo "shard $SHARD start $(date -u +%FT%TZ)"
-          python split_records.py "$SHARD" 20 > shard_records.json
+          python split_records.py "$SHARD" "${NSHARDS:-20}" > shard_records.json
           ./fetch_shard.sh
           echo "fetched $(date -u +%FT%TZ)"
           # Job log streams live, so memory samples survive a runner kill (artifacts do not).
