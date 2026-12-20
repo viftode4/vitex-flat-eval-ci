@@ -42,7 +42,11 @@ jobs:
           python split_records.py "$SHARD" 20 > shard_records.json
           ./fetch_shard.sh
           echo "fetched $(date -u +%FT%TZ)"
+          # Job log streams live, so memory samples survive a runner kill (artifacts do not).
+          ( while true; do echo "mem $(date -u +%T) $(free -m | awk 'NR==2{print "used_mb="$3" total_mb="$2}') evalrss_kb=$(ps -o rss= -C python | sort -n | tail -1)"; sleep 15; done ) &
+          SAMP=$!
           (python benchmark_up/benchmark/evaluate.py --records shard_records.json --data_root eval-data --pred_dir flat --ocr_results out/ocr.json --output shard_out.json --device cpu > shard_log.txt 2>&1; echo "exit=$?" >> shard_log.txt) || true
+          kill $SAMP 2>/dev/null || true
           tail -5 shard_log.txt
       - name: Show shard log even on failure
         if: always()
