@@ -51,7 +51,14 @@ jobs:
           # Job log streams live, so memory samples survive a runner kill (artifacts do not).
           ( while true; do echo "mem $(date -u +%T) $(free -m | awk 'NR==2{print "used_mb="$3" total_mb="$2}') evalrss_kb=$(ps -o rss= -C python | sort -n | tail -1)"; sleep 15; done ) &
           SAMP=$!
-          (python benchmark_up/benchmark/evaluate.py --records shard_records.json --data_root eval-data --pred_dir flat --ocr_results out/ocr.json --output shard_out.json --device cpu > shard_log.txt 2>&1; echo "exit=$?" >> shard_log.txt) || true
+          # One process per clip: memory is released between clips, and each clip's result is kept on its own.
+          python3 split_per_clip.py
+          for rf in per_clip/[0-9]*.json; do
+            name=$(basename "$rf" .json)
+            python benchmark_up/benchmark/evaluate.py --records "$rf" --data_root eval-data --pred_dir flat --ocr_results out/ocr.json --output "per_clip/out_$name.json" --device cpu > "per_clip/log_$name.txt" 2>&1
+            echo "clip $name exit=$? $(date -u +%T)" >> shard_log.txt
+            tail -2 "per_clip/log_$name.txt" >> shard_log.txt
+          done
           kill $SAMP 2>/dev/null || true
           tail -5 shard_log.txt
       - name: Show shard log even on failure
@@ -64,3 +71,4 @@ jobs:
           path: |
             shard_out.json
             shard_log.txt
+            per_clip/
